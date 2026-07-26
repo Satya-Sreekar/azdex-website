@@ -136,7 +136,10 @@
   font-weight: 400;
   color: #e7edf6;
   white-space: nowrap;
+  text-decoration: none;
+  transition: color 0.2s ease;
 }
+.ticker__item:hover { color: var(--gold-400); }
 .ticker__star { width: 1rem; height: auto; opacity: 0.9; }
 .ticker__formula {
   font-family: var(--font-mono);

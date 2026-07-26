@@ -77,7 +77,7 @@ export default function Home() {
         <div className="hero__ticker">
           <Marquee speed={34}>
             {products.map((p) => (
-              <span className="ticker__item" key={p.slug}>
+              <Link className="ticker__item" key={p.slug} to={`/products/${p.slug}`}>
                 <img
                   className="ticker__star"
                   src={`${import.meta.env.BASE_URL}logo-icon-on-dark.svg`}
@@ -85,7 +85,7 @@ export default function Home() {
                 />
                 {p.name}
                 <span className="ticker__formula">{p.formula}</span>
-              </span>
+              </Link>
             ))}
           </Marquee>
         </div>
