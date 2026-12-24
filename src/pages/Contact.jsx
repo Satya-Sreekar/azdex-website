@@ -38,6 +38,7 @@ export default function Contact() {
               <div>
                 <strong>Call or WhatsApp</strong>
                 <a href="tel:+919441773022">+91 94417 73022</a>
+                <a href="https://wa.me/919032628461" target="_blank" rel="noopener noreferrer">+91 90326 28461</a>
                 <span className="muted" style={{ fontSize: '0.95rem' }}>Mobile / WhatsApp</span>
               </div>
             </div>

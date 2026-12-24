@@ -53,6 +53,7 @@ export default function Footer() {
             <a href="mailto:info@azdex.co.in"><Mail /> info@azdex.co.in</a>
             <a href="mailto:sales@azdex.co.in"><Mail /> sales@azdex.co.in</a>
             <a href="tel:+919441773022"><Phone /> +91 94417 73022</a>
+            <a href="https://wa.me/919032628461" target="_blank" rel="noopener noreferrer"><Phone /> +91 90326 28461</a>
           </div>
           <span className="footer__note">Mobile / WhatsApp</span>
         </div>
